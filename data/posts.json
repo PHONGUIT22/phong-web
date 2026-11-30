@@ -1,5 +1,14 @@
 [
   {
+    "slug": "architecting-counciltaxcost-uk-civic-finance-engine",
+    "title": "Architecting CouncilTaxCost.co.uk: Normalizing Multi-Jurisdiction UK Local Government Finance Data Across 2,977 Outcodes and 363 Billing Authorities",
+    "excerpt": "How I engineered an open-data civic finance engine unifying MHCLG 2026/27 billing registers, Scottish 360ths multipliers, Welsh 2003 Band I tables, and VOA valuation rules into a deterministic calculator and programmatic lookup platform.",
+    "date": "2026-11-30",
+    "tags": ["Next.js", "Data Engineering", "Open Data", "Programmatic SEO", "E-E-A-T", "Civic Tech"],
+    "readingTime": "10 min read",
+    "featured": true
+  },
+  {
     "slug": "architecting-waterhardness-uk-geospatial-engine",
     "title": "Architecting WaterHardness.uk: Scaling a Hyper-Local Geospatial Engine to 3,000+ Nodes with Next.js 16, DWI Hydrological Datasets, and Algorithmic E-E-A-T",
     "excerpt": "How I engineered a high-performance spatial analytics platform across 1.7M+ UK postcodes, solved regulatory PDF friction, and achieved a 100,000% GSC impression surge in under 90 days.",

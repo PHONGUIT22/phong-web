@@ -53,6 +53,8 @@ export default function HomePage() {
             "https://layers.to/np798573l7ecnk8fcs",
             "https://www.npmjs.com/package/nostrpulse-mcp",
             "https://checkdamp.co.uk/",
+            "https://counciltaxcost.co.uk/",
+            "https://counciltaxcost.co.uk/about",
             "https://www.uit.edu.vn",
           ],
           "affiliation": {

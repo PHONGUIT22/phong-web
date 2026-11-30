@@ -48,6 +48,18 @@
     "status": "LIVE • 3,000+ NODES"
   },
   {
+    "id": "counciltaxcost-uk",
+    "name": "CouncilTaxCost.co.uk",
+    "tagline": "UK Council Tax bands, precept breakdowns & VOA valuation engine",
+    "description": "Deterministic UK civic finance engine normalizing 2026/27 MHCLG Live Tables, Scottish 360ths, and Welsh Band I schedules across 2,977 UK outcodes and 363 billing authorities—providing instant precept unbundling and free statutory calculators.",
+    "category": "Micro-SaaS",
+    "tech": ["Next.js", "TypeScript", "Open Data ETL", "Statutory Modeling", "JSON-LD", "Tailwind CSS"],
+    "github": null,
+    "demo": "https://counciltaxcost.co.uk",
+    "featured": false,
+    "status": "LIVE • 2,977 OUTCODES"
+  },
+  {
     "id": "oop-uit",
     "name": "OOP UIT Systems",
     "tagline": "Advanced Object-Oriented Programming architectures & design patterns",
