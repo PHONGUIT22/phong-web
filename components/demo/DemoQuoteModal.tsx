@@ -99,9 +99,10 @@ export default function DemoQuoteModal() {
                   Đã tiếp nhận yêu cầu báo giá thành công!
                 </h4>
                 <p className="text-sm text-slate-600 max-w-md mx-auto leading-relaxed">
-                  Cảm ơn Quý khách <strong>{fullName}</strong>. Bộ phận kỹ thuật & báo giá của{" "}
-                  <strong>{DEMO_BRAND.companyShortName}</strong> sẽ liên hệ qua số{" "}
-                  <strong className="text-[#ed3833]">{phone}</strong> trong vòng 2 giờ làm việc.
+                  Cảm ơn Quý khách <strong>{fullName}</strong>. Đây là màn hình mô phỏng ở{" "}
+                  <strong>chế độ Demo</strong> — khi bàn giao website chính thức, thông tin cùng số{" "}
+                  <strong className="text-[#ed3833]">{phone}</strong> sẽ được gửi thẳng về Email &
+                  Zalo của chủ xưởng.
                 </p>
               </div>
 
@@ -213,6 +214,10 @@ export default function DemoQuoteModal() {
                 </div>
               )}
 
+              <div className="rounded-[3px] border border-amber-300 bg-amber-50 px-3.5 py-2 text-xs text-amber-900">
+                <strong>Chế độ Demo:</strong> Biểu mẫu chỉ mô phỏng trải nghiệm đặt hàng / báo giá của khách hàng (không lưu hay gửi dữ liệu thật).
+              </div>
+
               {error && (
                 <div className="flex items-center gap-2 rounded-[3px] border border-[#ed3833]/40 bg-red-50 px-3.5 py-2.5 text-xs font-medium text-[#ed3833]">
                   <AlertCircle className="h-4 w-4 shrink-0" />
@@ -242,7 +247,7 @@ export default function DemoQuoteModal() {
                     type="tel"
                     value={phone}
                     onChange={(e) => setPhone(e.target.value)}
-                    placeholder="0902 887 387"
+                    placeholder="0900 000 000"
                     className="w-full rounded-[3px] border border-slate-300 px-3 py-2 text-sm text-slate-900 focus:border-[#003388] focus:outline-none"
                     required
                   />

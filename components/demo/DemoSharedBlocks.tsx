@@ -96,8 +96,8 @@ export function DemoPartnersStrip() {
     <section id="khach-hang" className="bg-white py-12 sm:py-16 border-t border-slate-100">
       <div className="container mx-auto max-w-6xl px-4">
         <DemoSectionHeading
-          title="KHÁCH HÀNG TIÊU BIỂU"
-          subtitle="Đối tác gia công tin cậy của các nhà máy sản xuất, doanh nghiệp FDI và nhà thầu công nghiệp."
+          title="KHÁCH HÀNG TIÊU BIỂU (MINH HỌA)"
+          subtitle="Khu vực trình diễn logo các nhà máy sản xuất, doanh nghiệp FDI và nhà thầu đối tác của Quý xưởng."
         />
 
         <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-4">
@@ -198,7 +198,7 @@ export function DemoQuoteStrip() {
               <div className="flex items-center gap-2.5 text-sm">
                 <CheckCircle2 className="h-5 w-5 shrink-0 text-emerald-300" />
                 <span>
-                  Đã đăng ký thành công cho <strong>{name}</strong> ({phone}). Kỹ sư sẽ liên hệ sớm nhất!
+                  [Bản Demo] Đã mô phỏng đăng ký thành công cho <strong>{name}</strong> ({phone}). Ở bản thật, dữ liệu sẽ gửi thẳng về Email/Zalo xưởng!
                 </span>
               </div>
               <button
@@ -254,6 +254,9 @@ export function DemoQuoteStrip() {
                   <span>{error}</span>
                 </div>
               )}
+              <p className="text-[11px] text-white/75">
+                * Bản Demo trải nghiệm: Điền thử thông tin để xem quy trình phản hồi khách hàng.
+              </p>
             </form>
           )}
         </div>

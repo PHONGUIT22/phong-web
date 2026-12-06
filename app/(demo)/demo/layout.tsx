@@ -4,14 +4,15 @@ import DemoHeader from "@/components/demo/DemoHeader";
 import DemoFooter from "@/components/demo/DemoFooter";
 import DemoFloatingWidgets from "@/components/demo/DemoFloatingWidgets";
 import DemoQuoteModal from "@/components/demo/DemoQuoteModal";
+import DemoWelcomeModal from "@/components/demo/DemoWelcomeModal";
 
 export const metadata: Metadata = {
   title: {
-    default: "Cơ Khí Chính Xác Bến Thành • Gia Công CNC, Laser Fiber & Kim Loại Tấm",
-    template: "%s • Cơ Khí Chính Xác Bến Thành",
+    default: "Mẫu Website Xưởng Cơ Khí CNC (Demo) • Cơ Khí Minh Phát",
+    template: "%s • Demo Website Cơ Khí",
   },
   description:
-    "Hệ thống gia công cơ khí chính xác CNC 3-4-5 trục, cắt Laser Fiber CNC 6kW, chấn dập và hàn kết cấu công nghiệp chuẩn ISO 9001:2015.",
+    "Bản demo giao diện website B2B giới thiệu xưởng gia công cơ khí chính xác CNC, cắt Laser Fiber và kim loại tấm (thông tin giả định để trình diễn).",
   robots: {
     index: false,
     follow: false,
@@ -37,6 +38,7 @@ export default function DemoLayout({
         <DemoFooter />
         <DemoFloatingWidgets />
         <DemoQuoteModal />
+        <DemoWelcomeModal />
       </div>
     </DemoQuoteProvider>
   );

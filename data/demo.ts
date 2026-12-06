@@ -112,17 +112,18 @@ export interface DemoPartner {
 }
 
 export const DEMO_BRAND = {
-  companyFullName: "CÔNG TY CỔ PHẦN CƠ KHÍ CHÍNH XÁC BẾN THÀNH",
-  companyShortName: "CƠ KHÍ BẾN THÀNH",
+  companyFullName: "CÔNG TY CỔ PHẦN CƠ KHÍ CHÍNH XÁC MINH PHÁT (MẪU DEMO)",
+  companyShortName: "CƠ KHÍ MINH PHÁT",
+  logoCode: "MP",
   tagline: "CHÍNH XÁC • BỀN BỈ • ĐÚNG TIẾN ĐỘ",
-  mst: "0316892451",
-  hqAddress: "248 Lý Thường Kiệt, P.14, Q.10, TP. Hồ Chí Minh",
-  factoryAddress: "Lô C4-7, Đường Số 8, KCN Vĩnh Lộc, H. Bình Chánh, TP. Hồ Chí Minh",
-  hotlineDisplay: "0902.887.387",
-  hotlineHref: "tel:0902887387",
-  zaloDisplay: "0902.887.387",
-  email: "sales@cokhibenthanhdemo.vn",
-  websiteDisplay: "cokhibenthanhdemo.vn",
+  mst: "0300-XXX-XXX (MST mẫu)",
+  hqAddress: "[Địa chỉ văn phòng của Quý xưởng] • TP. Hồ Chí Minh",
+  factoryAddress: "[Địa chỉ nhà máy / KCN của Quý xưởng] • TP.HCM / Bình Dương",
+  hotlineDisplay: "0900.000.000",
+  hotlineHref: "tel:0900000000",
+  zaloDisplay: "0900.000.000 (Zalo mẫu)",
+  email: "lienhe@tenxuongcuaban.vn",
+  websiteDisplay: "tenxuongcuaban.vn",
   workingHours: "T2 – T7: 07:30 – 17:00",
   isoCert: "ISO 9001:2015",
   establishedYear: "2011",
@@ -130,7 +131,7 @@ export const DEMO_BRAND = {
   factoryArea: "4.800 m²",
   staffCount: "65+ Kỹ sư & KTV",
   mapsSearchUrl:
-    "https://www.google.com/maps/search/?api=1&query=Khu+Cong+Nghiep+Vinh+Loc+Binh+Chanh+TP+HCM",
+    "https://www.google.com/maps/search/?api=1&query=Khu+Cong+Nghiep+TP+Ho+Chi+Minh",
 };
 
 export const DEMO_HERO_SLIDES: DemoHeroSlide[] = [
@@ -409,7 +410,7 @@ export const DEMO_CATEGORIES: DemoCategory[] = [
 export const DEMO_PRODUCTS: DemoProduct[] = [
   {
     id: "prod-01",
-    sku: "BT-CNC-01",
+    sku: "MP-CNC-01",
     name: "Trục truyền động chính xác CNC SUS304",
     categorySlug: "chi-tiet-may-cnc",
     categoryName: "Chi tiết máy CNC",
@@ -438,7 +439,7 @@ export const DEMO_PRODUCTS: DemoProduct[] = [
   },
   {
     id: "prod-02",
-    sku: "BT-CNC-02",
+    sku: "MP-CNC-02",
     name: "Mặt bích nối ống chịu áp lực JIS 10K / DIN",
     categorySlug: "chi-tiet-may-cnc",
     categoryName: "Chi tiết máy CNC",
@@ -466,7 +467,7 @@ export const DEMO_PRODUCTS: DemoProduct[] = [
   },
   {
     id: "prod-03",
-    sku: "BT-JIG-01",
+    sku: "MP-JIG-01",
     name: "Đồ gá kiểm tra cụm linh kiện (Jig CMM)",
     categorySlug: "khuon-mau-do-ga",
     categoryName: "Khuôn mẫu & Đồ gá",
@@ -494,7 +495,7 @@ export const DEMO_PRODUCTS: DemoProduct[] = [
   },
   {
     id: "prod-04",
-    sku: "BT-JIG-02",
+    sku: "MP-JIG-02",
     name: "Khuôn dập liên hoàn hợp kim SKD11",
     categorySlug: "khuon-mau-do-ga",
     categoryName: "Khuôn mẫu & Đồ gá",
@@ -522,7 +523,7 @@ export const DEMO_PRODUCTS: DemoProduct[] = [
   },
   {
     id: "prod-05",
-    sku: "BT-SHT-01",
+    sku: "MP-SHT-01",
     name: "Vỏ tủ điện công nghiệp sơn tĩnh điện IP65",
     categorySlug: "kim-loai-tam",
     categoryName: "Gia công kim loại tấm",
@@ -550,7 +551,7 @@ export const DEMO_PRODUCTS: DemoProduct[] = [
   },
   {
     id: "prod-06",
-    sku: "BT-SHT-02",
+    sku: "MP-SHT-02",
     name: "Khung vỏ máy & máng bảo vệ Inox 304",
     categorySlug: "kim-loai-tam",
     categoryName: "Gia công kim loại tấm",
@@ -577,7 +578,7 @@ export const DEMO_PRODUCTS: DemoProduct[] = [
   },
   {
     id: "prod-07",
-    sku: "BT-CNV-01",
+    sku: "MP-CNV-01",
     name: "Băng tải con lăn trọng lực khung Inox 304",
     categorySlug: "bang-tai-truyen-dong",
     categoryName: "Băng tải & Cơ cấu truyền động",
@@ -605,7 +606,7 @@ export const DEMO_PRODUCTS: DemoProduct[] = [
   },
   {
     id: "prod-08",
-    sku: "BT-SPR-01",
+    sku: "MP-SPR-01",
     name: "Bánh răng trụ truyền động mô-đun M3",
     categorySlug: "phu-tung-cong-nghiep",
     categoryName: "Phụ tùng công nghiệp",
@@ -633,7 +634,7 @@ export const DEMO_PRODUCTS: DemoProduct[] = [
   },
   {
     id: "prod-09",
-    sku: "BT-SPR-02",
+    sku: "MP-SPR-02",
     name: "Khớp nối trục đàn hồi & Gối đỡ bạc đạn CNC",
     categorySlug: "phu-tung-cong-nghiep",
     categoryName: "Phụ tùng công nghiệp",
@@ -659,7 +660,7 @@ export const DEMO_PRODUCTS: DemoProduct[] = [
   },
   {
     id: "prod-10",
-    sku: "BT-STL-01",
+    sku: "MP-STL-01",
     name: "Khung sàn thao tác & Kết cấu thép mạ kẽm",
     categorySlug: "ket-cau-thep-nhe",
     categoryName: "Kết cấu thép nhẹ",
@@ -910,16 +911,16 @@ export const DEMO_ORG_CHART = {
 export const DEMO_NEWS: DemoNewsArticle[] = [
   {
     id: "news-1",
-    slug: "nang-cap-he-thong-cat-laser-fiber-6kw-tai-nha-may-vinh-loc",
-    title: "Đưa vào vận hành hệ thống cắt Laser Fiber 6kW thế hệ mới tại KCN Vĩnh Lộc",
+    slug: "nang-cap-he-thong-cat-laser-fiber-6kw-tai-nha-may-mau",
+    title: "Đưa vào vận hành hệ thống cắt Laser Fiber 6kW thế hệ mới tại phân xưởng mẫu",
     category: "Năng lực sản xuất",
     date: "18/11/2026",
     readTime: "4 phút đọc",
     image: "/demo/news/news-1.svg",
     excerpt:
-      "Nhằm rút ngắn thời gian giao hàng đơn hàng kim loại tấm xuống còn 24 giờ, Cơ Khí Bến Thành chính thức bổ sung dây chuyền Laser Fiber 6kW khổ 1500×3000mm.",
+      "Nhằm rút ngắn thời gian giao hàng đơn hàng kim loại tấm xuống còn 24 giờ, Cơ Khí Minh Phát (Mẫu Demo) trình diễn bài viết cập nhật năng lực dây chuyền Laser Fiber 6kW.",
     content: [
-      "Trong quý IV/2026, Công ty Cổ phần Cơ khí Chính xác Bến Thành đã hoàn tất lắp đặt và hiệu chuẩn dây chuyền máy cắt Laser Fiber công suất 6kW sử dụng nguồn phát IPG và bàn chuyển đổi phôi tự động hai tầng.",
+      "Đây là bài viết mẫu minh họa chuyên mục Tin tức & Cập nhật năng lực sản xuất của Quý xưởng khi đưa website vào vận hành thực tế.",
       "Với công suất nâng cấp gấp đôi so với thế hệ trước, tốc độ cắt thép tấm SS400 từ 6mm đến 16mm tăng thêm 45%, đồng thời mở rộng khả năng cắt Inox SUS304 sạch cạnh không ba via lên đến độ dày 16mm bằng khí Nitơ áp suất cao.",
       "Sự đầu tư này giúp khách hàng doanh nghiệp sản xuất vỏ tủ điện, khung máy tự động hóa và nhà thầu kết cấu thép tiết kiệm trung bình 15% – 18% chi phí phôi nhờ thuật toán sắp xếp Nesting tự động, đảm bảo tiến độ giao nhanh trong 24–48 giờ.",
     ],
@@ -937,7 +938,7 @@ export const DEMO_NEWS: DemoNewsArticle[] = [
       "Cách kiểm soát độ song song, độ vuông góc và độ đồng tâm ±0.005mm cho đồ gá kiểm tra linh kiện ngành ô tô – điện tử.",
     content: [
       "Trong sản xuất linh kiện phụ trợ ô tô và điện tử, đồ gá kiểm tra (Inspection Jig) đóng vai trò là thước đo chuẩn cho toàn bộ dây chuyền lắp ráp. Chỉ một sai lệch nhỏ về độ phẳng hoặc vị trí chốt định vị có thể gây sai số hàng loạt.",
-      "Tại phân xưởng CNC Bến Thành, toàn bộ đế gá nhôm A6061-T6 và chốt định vị SKD11 đều được phân tích theo hệ thống dung sai hình học (GD&T) ngay từ giai đoạn lập trình CAM.",
+      "Tại phân xưởng CNC mẫu, toàn bộ đế gá nhôm A6061-T6 và chốt định vị SKD11 đều được phân tích theo hệ thống dung sai hình học (GD&T) ngay từ giai đoạn lập trình CAM.",
       "Sau gia công tinh và xử lý Anodize cứng bề mặt, mỗi bộ đồ gá đều trải qua quy trình đo điểm chuẩn tọa độ trên máy CMM 3D Mitutoyo trong phòng kiểm chuẩn ổn định nhiệt độ 20°C ± 1°C trước khi bàn giao kèm báo cáo nghiệm thu chi tiết.",
     ],
     relatedServiceSlug: "cnc",

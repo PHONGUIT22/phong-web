@@ -12,9 +12,9 @@ import {
 } from "@/components/demo/DemoSharedBlocks";
 
 export const metadata: Metadata = {
-  title: "Giới thiệu & Hồ sơ năng lực",
+  title: "Giới thiệu & Hồ sơ năng lực (Demo)",
   description:
-    "Hồ sơ năng lực, sơ đồ tổ chức và bảng công suất máy móc gia công CNC, Laser Fiber của Cơ Khí Chính Xác Bến Thành.",
+    "Trang mẫu giới thiệu hồ sơ năng lực, sơ đồ tổ chức và bảng công suất máy móc gia công CNC, Laser Fiber cho xưởng cơ khí.",
 };
 
 export default function DemoIntroPage() {

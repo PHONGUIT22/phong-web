@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import DemoContactClient from "@/components/demo/DemoContactClient";
 
 export const metadata: Metadata = {
-  title: "Liên hệ & Báo giá",
+  title: "Liên hệ & Báo giá (Demo)",
   description:
-    "Liên hệ Cơ Khí Chính Xác Bến Thành tại KCN Vĩnh Lộc và Văn phòng Quận 10, TP.HCM để nhận tư vấn và báo giá gia công cơ khí.",
+    "Trang liên hệ mẫu của website xưởng cơ khí CNC (thông tin giả định để trình diễn giao diện).",
 };
 
 export default function DemoContactPage() {

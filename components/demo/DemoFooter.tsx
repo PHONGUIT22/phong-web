@@ -159,10 +159,10 @@ export default function DemoFooter() {
       <div className="bg-[#002b75] border-t border-white/10 py-4 text-xs text-white/80">
         <div className="container mx-auto max-w-6xl px-4 flex flex-col sm:flex-row items-center justify-between gap-2 text-center sm:text-left">
           <p>
-            © {new Date().getFullYear()} {DEMO_BRAND.companyFullName}. Bảo lưu mọi quyền.
+            © {new Date().getFullYear()} {DEMO_BRAND.companyFullName}.
           </p>
-          <p className="text-[11px] text-white/70">
-            Giao diện B2B Công nghiệp • Chuẩn Responsive & Trải nghiệm đặt hàng nhanh
+          <p className="rounded-[2px] bg-amber-400/20 border border-amber-300/40 px-2.5 py-0.5 text-[11px] font-bold text-amber-200">
+            BẢN DEMO GIAO DIỆN MẪU • DỮ LIỆU GIẢ ĐỊNH ĐỂ TRÌNH DIỄN
           </p>
         </div>
       </div>

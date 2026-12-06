@@ -92,7 +92,7 @@ export default function DemoHomeClient() {
             <div className="lg:col-span-6 relative overflow-hidden rounded-[3px] shadow-[1px_1px_10px_rgba(0,0,0,0.1)] bg-[#0f172a] min-h-[280px]">
               <img
                 src="/demo/about-workshop.svg"
-                alt="Phân xưởng gia công CNC Cơ Khí Bến Thành"
+                alt={`Phân xưởng gia công CNC mẫu ${DEMO_BRAND.companyShortName}`}
                 className="h-full w-full object-cover"
               />
               <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-slate-950/90 via-slate-950/60 to-transparent p-5 text-white">
@@ -142,10 +142,13 @@ export default function DemoHomeClient() {
                   phía Nam.
                 </p>
                 <p className="text-sm sm:text-[15px] text-slate-700 leading-relaxed text-justify">
-                  Với nhà máy quy mô <strong>{DEMO_BRAND.factoryArea}</strong> tại KCN Vĩnh Lộc cùng
+                  Với nhà máy quy mô <strong>{DEMO_BRAND.factoryArea}</strong> cùng
                   hệ thống máy Phay/Tiện CNC Nhật Bản và dây chuyền đo kiểm CMM chuẩn{" "}
                   <strong>{DEMO_BRAND.isoCert}</strong>, chúng tôi cam kết đáp ứng chính xác từng
-                  chi tiết máy, đồ gá và vỏ tủ công nghiệp theo đúng tiến độ của đối tác.
+                  chi tiết máy, đồ gá và vỏ tủ công nghiệp theo đúng tiến độ của đối tác.{" "}
+                  <span className="text-xs italic text-slate-500">
+                    (Đoạn giới thiệu mẫu — nội dung sẽ được biên tập theo lịch sử & năng lực thật của Quý xưởng).
+                  </span>
                 </p>
               </div>
 
@@ -283,7 +286,7 @@ export default function DemoHomeClient() {
             NĂNG LỰC NHÀ XƯỞNG & THIẾT BỊ
           </h2>
           <p className="mt-2 text-sm text-slate-300 max-w-2xl mx-auto">
-            Hình ảnh thực tế hệ thống máy móc gia công CNC, Laser Fiber và phòng đo kiểm QC tại KCN Vĩnh Lộc. Nhấp vào ảnh để phóng to.
+            Hình ảnh minh họa hệ thống máy móc gia công CNC, Laser Fiber và phòng đo kiểm QC (sẽ thay bằng ảnh chụp thực tế tại xưởng Quý khách). Nhấp vào ảnh để phóng to.
           </p>
         </div>
 

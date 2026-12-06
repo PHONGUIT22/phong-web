@@ -206,7 +206,7 @@ export default function DemoContactClient() {
                     fill="#003388"
                     fontFamily="sans-serif"
                   >
-                    KCN VĨNH LỘC
+                    KCN MẪU
                   </text>
 
                   {/* HQ Corridor Node */}
@@ -227,7 +227,7 @@ export default function DemoContactClient() {
                     fill="#334155"
                     fontFamily="sans-serif"
                   >
-                    VP Quận 10
+                    VP Trung tâm
                   </text>
 
                   {/* Factory Pin Marker */}
@@ -246,8 +246,8 @@ export default function DemoContactClient() {
                   <div className="text-xs">
                     <div className="font-bold text-[#003388]">
                       {activeLocation === "factory"
-                        ? "Nhà máy sản xuất (KCN Vĩnh Lộc)"
-                        : "Văn phòng giao dịch (Quận 10)"}
+                        ? "Nhà máy sản xuất (Bản đồ minh họa)"
+                        : "Văn phòng giao dịch (Bản đồ minh họa)"}
                     </div>
                     <div className="text-slate-600 line-clamp-1">
                       {activeLocation === "factory"
@@ -293,9 +293,9 @@ export default function DemoContactClient() {
                     Cảm ơn Quý khách đã gửi yêu cầu liên hệ!
                   </h3>
                   <p className="text-sm text-slate-600 max-w-md mx-auto leading-relaxed">
-                    Thông tin của <strong>{fullName}</strong> ({phone}) đã được chuyển đến phòng
-                    Kinh doanh & Kỹ thuật. Chúng tôi sẽ phản hồi qua email{" "}
-                    <strong>{email}</strong> hoặc điện thoại trong vòng 2 giờ làm việc.
+                    Đây là thông báo mô phỏng ở <strong>chế độ Demo</strong> cho{" "}
+                    <strong>{fullName}</strong> ({phone} • {email}). Khi triển khai chính thức,
+                    yêu cầu sẽ được gửi trực tiếp về Email / Zalo của Quý xưởng.
                   </p>
                 </div>
                 <button
@@ -311,6 +311,9 @@ export default function DemoContactClient() {
               </div>
             ) : (
               <form onSubmit={handleSubmit} className="space-y-4">
+                <div className="rounded-[3px] border border-amber-300 bg-amber-50 px-3.5 py-2.5 text-xs text-amber-900">
+                  <strong>Chế độ Demo:</strong> Toàn bộ địa chỉ, MST, số Hotline trên trang này là dữ liệu mẫu minh họa để chủ xưởng xem trước bố cục web.
+                </div>
                 {error && (
                   <div className="flex items-center gap-2 rounded-[3px] border border-[#ed3833]/40 bg-red-50 px-3.5 py-2.5 text-xs font-medium text-[#ed3833]">
                     <AlertCircle className="h-4 w-4 shrink-0" />
@@ -340,7 +343,7 @@ export default function DemoContactClient() {
                       type="tel"
                       value={phone}
                       onChange={(e) => setPhone(e.target.value)}
-                      placeholder="0902 887 387"
+                      placeholder="0900 000 000"
                       className="w-full rounded-[3px] border border-slate-300 px-3.5 py-2.5 text-sm text-slate-900 focus:border-[#003388] focus:outline-none"
                       required
                     />

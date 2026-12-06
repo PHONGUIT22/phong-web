@@ -27,6 +27,7 @@ export default function DemoHeader() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [mobileSubmenu, setMobileSubmenu] = useState<"services" | "products" | null>(null);
   const [openDropdown, setOpenDropdown] = useState<"services" | "products" | null>(null);
+  const [showDemoNotice, setShowDemoNotice] = useState(true);
 
   const handleSearchSubmit = (e: React.FormEvent) => {
     e.preventDefault();
@@ -48,6 +49,29 @@ export default function DemoHeader() {
 
   return (
     <header className="w-full relative z-40">
+      {/* Unmistakable Live Demo Strip for Client Presentations */}
+      {showDemoNotice && (
+        <div className="bg-slate-900 text-white border-b border-amber-400/40 text-xs">
+          <div className="container mx-auto max-w-6xl px-4 py-2 flex flex-wrap items-center justify-between gap-2">
+            <div className="flex flex-wrap items-center gap-2 leading-snug">
+              <span className="inline-block rounded-[2px] bg-amber-400 px-2 py-0.5 text-[10px] font-bold uppercase tracking-wider text-slate-950 shrink-0">
+                WEBSITE DEMO MẪU
+              </span>
+              <span className="text-slate-200">
+                Đây là bản demo giao diện cho <strong>Xưởng Cơ Khí</strong> — Tên công ty mẫu (Minh Phát), MST, Hotline (<strong className="text-amber-300">{DEMO_BRAND.hotlineDisplay}</strong>) & hình ảnh sẽ được thay bằng thông tin thật của Quý xưởng.
+              </span>
+            </div>
+            <button
+              type="button"
+              onClick={() => setShowDemoNotice(false)}
+              className="shrink-0 text-[11px] font-medium text-slate-300 hover:text-white underline"
+            >
+              Ẩn thông báo
+            </button>
+          </div>
+        </div>
+      )}
+
       {/* Top Corporate Info Bar */}
       <div className="bg-[#003388] text-white text-xs">
         <div className="container mx-auto max-w-6xl px-4 py-2 flex flex-wrap items-center justify-between gap-2">
@@ -108,14 +132,19 @@ export default function DemoHeader() {
                   fill="#ffffff"
                   fontFamily="sans-serif"
                 >
-                  BT
+                  {DEMO_BRAND.logoCode}
                 </text>
               </svg>
             </div>
             <div className="flex flex-col leading-tight">
-              <span className="text-base sm:text-lg font-bold uppercase tracking-tight text-[#003388] group-hover:text-[#0b668f] transition-colors">
-                {DEMO_BRAND.companyShortName}
-              </span>
+              <div className="flex items-center gap-1.5">
+                <span className="text-base sm:text-lg font-bold uppercase tracking-tight text-[#003388] group-hover:text-[#0b668f] transition-colors">
+                  {DEMO_BRAND.companyShortName}
+                </span>
+                <span className="rounded-[2px] bg-amber-400 px-1.5 py-0.5 text-[9px] font-bold uppercase tracking-wider text-slate-950">
+                  DEMO
+                </span>
+              </div>
               <span className="text-[10px] font-medium uppercase tracking-wider text-slate-500">
                 {DEMO_BRAND.tagline}
               </span>
@@ -276,7 +305,7 @@ export default function DemoHeader() {
                 type="text"
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
-                placeholder="Nhập tên sản phẩm, mã SKU (vd: BT-CNC-01), vật liệu Inox 304..."
+                placeholder="Nhập tên sản phẩm, mã SKU (vd: MP-CNC-01), vật liệu Inox 304..."
                 className="flex-1 rounded-[3px] border border-slate-300 bg-white px-3.5 py-2 text-sm text-slate-900 focus:border-[#003388] focus:outline-none"
                 autoFocus
               />
