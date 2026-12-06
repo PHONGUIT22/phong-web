@@ -13,6 +13,7 @@ const config: Config = {
         serif: ["var(--font-serif)", "serif"],
         sans: ["var(--font-sans)", "sans-serif"],
         mono: ["var(--font-mono)", "monospace"],
+        roboto: ["var(--font-roboto)", "sans-serif"],
       },
       colors: {
         brand: {

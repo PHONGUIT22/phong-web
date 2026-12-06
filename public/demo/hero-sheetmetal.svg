@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 700">
+  
+  <defs>
+    <linearGradient id="steelDark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="55%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#0a1628"/>
+    </linearGradient>
+    <linearGradient id="navyInd" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#002366"/>
+      <stop offset="60%" stop-color="#003388"/>
+      <stop offset="100%" stop-color="#0b668f"/>
+    </linearGradient>
+    <linearGradient id="metalH" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#94a3b8"/>
+      <stop offset="25%" stop-color="#e2e8f0"/>
+      <stop offset="50%" stop-color="#cbd5e1"/>
+      <stop offset="75%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#64748b"/>
+    </linearGradient>
+    <linearGradient id="metalV" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#cbd5e1"/>
+      <stop offset="30%" stop-color="#f1f5f9"/>
+      <stop offset="65%" stop-color="#94a3b8"/>
+      <stop offset="100%" stop-color="#475569"/>
+    </linearGradient>
+    <linearGradient id="aluPlate" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f1f5f9"/>
+      <stop offset="50%" stop-color="#cbd5e1"/>
+      <stop offset="100%" stop-color="#94a3b8"/>
+    </linearGradient>
+    <linearGradient id="studioBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#e8eef7"/>
+    </linearGradient>
+    <radialGradient id="laserGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="1"/>
+      <stop offset="25%" stop-color="#fbbf24" stop-opacity="0.95"/>
+      <stop offset="55%" stop-color="#ed3833" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#ed3833" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="gridBlueprint" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="rgba(148,163,184,0.14)" stroke-width="1"/>
+      <path d="M 200 0 L 0 0 0 200" fill="none" stroke="rgba(148,163,184,0.28)" stroke-width="1.2"/>
+    </pattern>
+    <pattern id="gridLight" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="rgba(0,51,136,0.06)" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1600" height="700" fill="url(#navyInd)"/>
+  <rect width="1600" height="700" fill="url(#gridBlueprint)"/>
+  <circle cx="1150" cy="350" r="380" fill="#0f172a" opacity="0.45"/>
+  <!-- Hydraulic Press Brake Ram -->
+  <rect x="780" y="90" width="700" height="170" rx="6" fill="#002366" stroke="#38bdf8" stroke-width="2"/>
+  <rect x="820" y="130" width="620" height="90" fill="#0f172a" stroke="#334155"/>
+  <!-- Upper Punch Blade -->
+  <polygon points="840,260 1420,260 1420,330 1130,365 840,330" fill="url(#metalH)" stroke="#475569" stroke-width="2"/>
+  <!-- Bent Metal Sheet -->
+  <polygon points="840,395 1130,432 1420,395 1420,415 1130,452 840,415" fill="#e2e8f0" stroke="#0f172a" stroke-width="2"/>
+  <!-- Lower V-Die Block -->
+  <polygon points="840,445 1090,445 1130,480 1170,445 1420,445 1420,565 840,565" fill="#1e293b" stroke="#64748b" stroke-width="2"/>
+  <!-- Hydraulic Cylinders -->
+  <rect x="900" y="30" width="75" height="60" fill="url(#metalH)" stroke="#475569"/>
+  <rect x="1285" y="30" width="75" height="60" fill="url(#metalH)" stroke="#475569"/>
+  <!-- Angle Tolerance Indicators -->
+  <path d="M 1130 432 L 1220 432 A 90 90 0 0 0 1205 385" fill="none" stroke="#ed3833" stroke-width="2.5"/>
+  <circle cx="1130" cy="432" r="6" fill="#ed3833"/>
+</svg>

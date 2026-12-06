@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 420">
+  
+  <defs>
+    <linearGradient id="steelDark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="55%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#0a1628"/>
+    </linearGradient>
+    <linearGradient id="navyInd" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#002366"/>
+      <stop offset="60%" stop-color="#003388"/>
+      <stop offset="100%" stop-color="#0b668f"/>
+    </linearGradient>
+    <linearGradient id="metalH" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#94a3b8"/>
+      <stop offset="25%" stop-color="#e2e8f0"/>
+      <stop offset="50%" stop-color="#cbd5e1"/>
+      <stop offset="75%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#64748b"/>
+    </linearGradient>
+    <linearGradient id="metalV" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#cbd5e1"/>
+      <stop offset="30%" stop-color="#f1f5f9"/>
+      <stop offset="65%" stop-color="#94a3b8"/>
+      <stop offset="100%" stop-color="#475569"/>
+    </linearGradient>
+    <linearGradient id="aluPlate" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f1f5f9"/>
+      <stop offset="50%" stop-color="#cbd5e1"/>
+      <stop offset="100%" stop-color="#94a3b8"/>
+    </linearGradient>
+    <linearGradient id="studioBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#e8eef7"/>
+    </linearGradient>
+    <radialGradient id="laserGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="1"/>
+      <stop offset="25%" stop-color="#fbbf24" stop-opacity="0.95"/>
+      <stop offset="55%" stop-color="#ed3833" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#ed3833" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="gridBlueprint" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="rgba(148,163,184,0.14)" stroke-width="1"/>
+      <path d="M 200 0 L 0 0 0 200" fill="none" stroke="rgba(148,163,184,0.28)" stroke-width="1.2"/>
+    </pattern>
+    <pattern id="gridLight" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="rgba(0,51,136,0.06)" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="560" height="420" fill="url(#studioBg)"/>
+  <rect width="560" height="420" fill="url(#gridLight)"/>
+  <path d="M 382.0 210.0 L 381.8 217.1 L 407.2 224.3 L 404.4 240.1 L 378.0 238.1 L 375.8 244.9 L 373.2 251.5 L 394.7 266.9 L 386.6 280.8 L 362.5 270.0 L 358.1 275.6 L 353.4 280.9 L 368.3 302.7 L 356.0 313.0 L 337.0 294.6 L 331.0 298.3 L 324.7 301.7 L 331.2 327.3 L 316.1 332.8 L 304.7 309.0 L 297.7 310.5 L 290.7 311.4 L 288.0 337.7 L 272.0 337.7 L 269.3 311.4 L 262.3 310.5 L 255.3 309.0 L 243.9 332.8 L 228.8 327.3 L 235.3 301.7 L 229.0 298.3 L 223.0 294.6 L 204.0 313.0 L 191.7 302.7 L 206.6 280.9 L 201.9 275.6 L 197.5 270.0 L 173.4 280.8 L 165.3 266.9 L 186.8 251.5 L 184.2 244.9 L 182.0 238.1 L 155.6 240.1 L 152.8 224.3 L 178.2 217.1 L 178.0 210.0 L 178.2 202.9 L 152.8 195.7 L 155.6 179.9 L 182.0 181.9 L 184.2 175.1 L 186.8 168.5 L 165.3 153.1 L 173.4 139.2 L 197.5 150.0 L 201.9 144.4 L 206.6 139.1 L 191.7 117.3 L 204.0 107.0 L 223.0 125.4 L 229.0 121.7 L 235.3 118.3 L 228.8 92.7 L 243.9 87.2 L 255.3 111.0 L 262.3 109.5 L 269.3 108.6 L 272.0 82.3 L 288.0 82.3 L 290.7 108.6 L 297.7 109.5 L 304.7 111.0 L 316.1 87.2 L 331.2 92.7 L 324.7 118.3 L 331.0 121.7 L 337.0 125.4 L 356.0 107.0 L 368.3 117.3 L 353.4 139.1 L 358.1 144.4 L 362.5 150.0 L 386.6 139.2 L 394.7 153.1 L 373.2 168.5 L 375.8 175.1 L 378.0 181.9 L 404.4 179.9 L 407.2 195.7 L 381.8 202.9 Z" fill="url(#metalH)" stroke="#334155" stroke-width="3"/>
+   <circle cx="280" cy="210" r="72" fill="#e2e8f0" stroke="#64748b" stroke-width="2"/>
+   <circle cx="280" cy="210" r="36" fill="#0f172a" stroke="#003388" stroke-width="5"/>
+   <rect x="272" y="166" width="16" height="16" fill="#0f172a"/>
+</svg>

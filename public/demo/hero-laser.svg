@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 700">
+  
+  <defs>
+    <linearGradient id="steelDark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="55%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#0a1628"/>
+    </linearGradient>
+    <linearGradient id="navyInd" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#002366"/>
+      <stop offset="60%" stop-color="#003388"/>
+      <stop offset="100%" stop-color="#0b668f"/>
+    </linearGradient>
+    <linearGradient id="metalH" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#94a3b8"/>
+      <stop offset="25%" stop-color="#e2e8f0"/>
+      <stop offset="50%" stop-color="#cbd5e1"/>
+      <stop offset="75%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#64748b"/>
+    </linearGradient>
+    <linearGradient id="metalV" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#cbd5e1"/>
+      <stop offset="30%" stop-color="#f1f5f9"/>
+      <stop offset="65%" stop-color="#94a3b8"/>
+      <stop offset="100%" stop-color="#475569"/>
+    </linearGradient>
+    <linearGradient id="aluPlate" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f1f5f9"/>
+      <stop offset="50%" stop-color="#cbd5e1"/>
+      <stop offset="100%" stop-color="#94a3b8"/>
+    </linearGradient>
+    <linearGradient id="studioBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#e8eef7"/>
+    </linearGradient>
+    <radialGradient id="laserGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="1"/>
+      <stop offset="25%" stop-color="#fbbf24" stop-opacity="0.95"/>
+      <stop offset="55%" stop-color="#ed3833" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#ed3833" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="gridBlueprint" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="rgba(148,163,184,0.14)" stroke-width="1"/>
+      <path d="M 200 0 L 0 0 0 200" fill="none" stroke="rgba(148,163,184,0.28)" stroke-width="1.2"/>
+    </pattern>
+    <pattern id="gridLight" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="rgba(0,51,136,0.06)" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1600" height="700" fill="#090f1a"/>
+  <rect width="1600" height="700" fill="url(#gridBlueprint)"/>
+  <circle cx="1140" cy="430" r="360" fill="#ed3833" opacity="0.16"/>
+  <!-- Laser Bed Slats -->
+  <polygon points="740,510 1520,510 1440,610 660,610" fill="#1e293b" stroke="#334155" stroke-width="2"/>
+  <!-- Stainless Steel Sheet -->
+  <polygon points="820,440 1430,440 1350,565 740,565" fill="url(#metalH)" stroke="#475569" stroke-width="2"/>
+  <!-- Perforated Gear & Geometric Cutouts on Sheet -->
+  <path d="M 1011.0 502.0 L 1010.8 505.2 L 1019.4 508.7 L 1017.5 515.9 L 1008.3 514.6 L 1006.8 517.5 L 1005.1 520.2 L 1010.8 527.5 L 1005.5 532.8 L 998.2 527.1 L 995.5 528.8 L 992.6 530.3 L 993.9 539.5 L 986.7 541.4 L 983.2 532.8 L 980.0 533.0 L 976.8 532.8 L 973.3 541.4 L 966.1 539.5 L 967.4 530.3 L 964.5 528.8 L 961.8 527.1 L 954.5 532.8 L 949.2 527.5 L 954.9 520.2 L 953.2 517.5 L 951.7 514.6 L 942.5 515.9 L 940.6 508.7 L 949.2 505.2 L 949.0 502.0 L 949.2 498.8 L 940.6 495.3 L 942.5 488.1 L 951.7 489.4 L 953.2 486.5 L 954.9 483.8 L 949.2 476.5 L 954.5 471.2 L 961.8 476.9 L 964.5 475.2 L 967.4 473.7 L 966.1 464.5 L 973.3 462.6 L 976.8 471.2 L 980.0 471.0 L 983.2 471.2 L 986.7 462.6 L 993.9 464.5 L 992.6 473.7 L 995.5 475.2 L 998.2 476.9 L 1005.5 471.2 L 1010.8 476.5 L 1005.1 483.8 L 1006.8 486.5 L 1008.3 489.4 L 1017.5 488.1 L 1019.4 495.3 L 1010.8 498.8 Z" fill="#0f172a" stroke="#64748b" stroke-width="1.5"/>
+  <circle cx="980" cy="502" r="15" fill="url(#metalH)"/>
+  <rect x="1220" y="476" width="80" height="48" rx="4" fill="#0f172a" stroke="#64748b" stroke-width="1.5"/>
+  <!-- Fiber Laser Cutting Head -->
+  <rect x="1095" y="40" width="90" height="190" rx="4" fill="#1e293b" stroke="#64748b" stroke-width="2"/>
+  <rect x="1112" y="230" width="56" height="90" fill="url(#metalH)" stroke="#475569"/>
+  <polygon points="1122,320 1158,320 1144,370 1136,370" fill="#d97706" stroke="#b45309" stroke-width="1.5"/>
+  <!-- Intense Laser Beam & Sparks -->
+  <line x1="1140" y1="370" x2="1140" y2="495" stroke="#ffffff" stroke-width="4"/>
+  <line x1="1140" y1="370" x2="1140" y2="495" stroke="#ed3833" stroke-width="10" opacity="0.45"/>
+  <circle cx="1140" cy="495" r="78" fill="url(#laserGlow)"/>
+  <g stroke="#fbbf24" stroke-width="2.5" stroke-linecap="round">
+    <line x1="1140" y1="495" x2="1075" y2="455"/>
+    <line x1="1140" y1="495" x2="1210" y2="448"/>
+    <line x1="1140" y1="495" x2="1055" y2="525"/>
+    <line x1="1140" y1="495" x2="1235" y2="520"/>
+    <line x1="1140" y1="495" x2="1100" y2="428"/>
+    <line x1="1140" y1="495" x2="1188" y2="430"/>
+  </g>
+</svg>

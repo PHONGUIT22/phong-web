@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 700">
+  
+  <defs>
+    <linearGradient id="steelDark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="55%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#0a1628"/>
+    </linearGradient>
+    <linearGradient id="navyInd" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#002366"/>
+      <stop offset="60%" stop-color="#003388"/>
+      <stop offset="100%" stop-color="#0b668f"/>
+    </linearGradient>
+    <linearGradient id="metalH" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#94a3b8"/>
+      <stop offset="25%" stop-color="#e2e8f0"/>
+      <stop offset="50%" stop-color="#cbd5e1"/>
+      <stop offset="75%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#64748b"/>
+    </linearGradient>
+    <linearGradient id="metalV" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#cbd5e1"/>
+      <stop offset="30%" stop-color="#f1f5f9"/>
+      <stop offset="65%" stop-color="#94a3b8"/>
+      <stop offset="100%" stop-color="#475569"/>
+    </linearGradient>
+    <linearGradient id="aluPlate" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f1f5f9"/>
+      <stop offset="50%" stop-color="#cbd5e1"/>
+      <stop offset="100%" stop-color="#94a3b8"/>
+    </linearGradient>
+    <linearGradient id="studioBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#e8eef7"/>
+    </linearGradient>
+    <radialGradient id="laserGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="1"/>
+      <stop offset="25%" stop-color="#fbbf24" stop-opacity="0.95"/>
+      <stop offset="55%" stop-color="#ed3833" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#ed3833" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="gridBlueprint" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="rgba(148,163,184,0.14)" stroke-width="1"/>
+      <path d="M 200 0 L 0 0 0 200" fill="none" stroke="rgba(148,163,184,0.28)" stroke-width="1.2"/>
+    </pattern>
+    <pattern id="gridLight" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="rgba(0,51,136,0.06)" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1600" height="700" fill="url(#steelDark)"/>
+  <rect width="1600" height="700" fill="url(#gridBlueprint)"/>
+  <!-- Ambient radial glow -->
+  <circle cx="1180" cy="340" r="420" fill="#0b668f" opacity="0.22"/>
+  <circle cx="980" cy="220" r="240" fill="#003388" opacity="0.35"/>
+  <!-- CNC Machine Gantry Frame -->
+  <rect x="760" y="70" width="720" height="560" rx="8" fill="#0f172a" stroke="#334155" stroke-width="3"/>
+  <rect x="800" y="100" width="640" height="450" fill="#162238" stroke="#1e3a5f" stroke-width="2"/>
+  <!-- Worktable & T-Slots -->
+  <rect x="830" y="470" width="580" height="60" fill="url(#metalV)" stroke="#475569" stroke-width="2"/>
+  <line x1="830" y1="490" x2="1410" y2="490" stroke="#334155" stroke-width="4"/>
+  <line x1="830" y1="510" x2="1410" y2="510" stroke="#334155" stroke-width="4"/>
+  <!-- Machined Precision Aluminum Block on Table -->
+  <rect x="960" y="370" width="320" height="100" rx="4" fill="url(#aluPlate)" stroke="#475569" stroke-width="2"/>
+  <rect x="995" y="340" width="250" height="30" rx="2" fill="url(#metalH)" stroke="#64748b"/>
+  <circle cx="1040" cy="420" r="24" fill="#1e293b" stroke="#64748b" stroke-width="4"/>
+  <circle cx="1120" cy="420" r="32" fill="#0f172a" stroke="#94a3b8" stroke-width="5"/>
+  <circle cx="1200" cy="420" r="24" fill="#1e293b" stroke="#64748b" stroke-width="4"/>
+  <!-- 5-Axis Spindle Head -->
+  <rect x="1065" y="100" width="110" height="120" fill="url(#metalH)" stroke="#475569" stroke-width="2"/>
+  <rect x="1085" y="220" width="70" height="50" fill="#1e293b" stroke="#64748b" stroke-width="2"/>
+  <polygon points="1100,270 1140,270 1126,315 1114,315" fill="url(#metalH)" stroke="#475569"/>
+  <rect x="1117" y="315" width="6" height="35" fill="#e2e8f0"/>
+  <!-- Coolant & Toolpath Arcs -->
+  <circle cx="1120" cy="350" r="46" fill="url(#laserGlow)" opacity="0.45"/>
+  <path d="M 880 280 Q 1000 180 1120 350 T 1360 260" fill="none" stroke="#38bdf8" stroke-width="2" stroke-dasharray="8 6" opacity="0.7"/>
+  <!-- Blueprint Coordinate Rings & Gear Motif -->
+  <path d="M 1426.0 190.0 L 1425.8 195.2 L 1441.4 200.3 L 1439.1 211.6 L 1422.8 210.4 L 1421.0 215.3 L 1418.8 220.0 L 1431.2 230.6 L 1424.8 240.3 L 1410.2 232.9 L 1406.7 236.7 L 1402.9 240.2 L 1410.3 254.8 L 1400.6 261.2 L 1390.0 248.8 L 1385.3 251.0 L 1380.4 252.8 L 1381.6 269.1 L 1370.3 271.4 L 1365.2 255.8 L 1360.0 256.0 L 1354.8 255.8 L 1349.7 271.4 L 1338.4 269.1 L 1339.6 252.8 L 1334.7 251.0 L 1330.0 248.8 L 1319.4 261.2 L 1309.7 254.8 L 1317.1 240.2 L 1313.3 236.7 L 1309.8 232.9 L 1295.2 240.3 L 1288.8 230.6 L 1301.2 220.0 L 1299.0 215.3 L 1297.2 210.4 L 1280.9 211.6 L 1278.6 200.3 L 1294.2 195.2 L 1294.0 190.0 L 1294.2 184.8 L 1278.6 179.7 L 1280.9 168.4 L 1297.2 169.6 L 1299.0 164.7 L 1301.2 160.0 L 1288.8 149.4 L 1295.2 139.7 L 1309.8 147.1 L 1313.3 143.3 L 1317.1 139.8 L 1309.7 125.2 L 1319.4 118.8 L 1330.0 131.2 L 1334.7 129.0 L 1339.6 127.2 L 1338.4 110.9 L 1349.7 108.6 L 1354.8 124.2 L 1360.0 124.0 L 1365.2 124.2 L 1370.3 108.6 L 1381.6 110.9 L 1380.4 127.2 L 1385.3 129.0 L 1390.0 131.2 L 1400.6 118.8 L 1410.3 125.2 L 1402.9 139.8 L 1406.7 143.3 L 1410.2 147.1 L 1424.8 139.7 L 1431.2 149.4 L 1418.8 160.0 L 1421.0 164.7 L 1422.8 169.6 L 1439.1 168.4 L 1441.4 179.7 L 1425.8 184.8 Z" fill="none" stroke="rgba(56,189,248,0.28)" stroke-width="2"/>
+  <circle cx="1360" cy="190" r="38" fill="none" stroke="rgba(56,189,248,0.28)" stroke-width="2"/>
+  <!-- Left CAD Crosshairs -->
+  <line x1="840" y1="150" x2="900" y2="150" stroke="#38bdf8" stroke-width="1.5" opacity="0.6"/>
+  <line x1="870" y1="120" x2="870" y2="180" stroke="#38bdf8" stroke-width="1.5" opacity="0.6"/>
+  <circle cx="870" cy="150" r="18" fill="none" stroke="#38bdf8" stroke-width="1.5" opacity="0.6"/>
+</svg>

@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400">
+  
+  <defs>
+    <linearGradient id="steelDark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="55%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#0a1628"/>
+    </linearGradient>
+    <linearGradient id="navyInd" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#002366"/>
+      <stop offset="60%" stop-color="#003388"/>
+      <stop offset="100%" stop-color="#0b668f"/>
+    </linearGradient>
+    <linearGradient id="metalH" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#94a3b8"/>
+      <stop offset="25%" stop-color="#e2e8f0"/>
+      <stop offset="50%" stop-color="#cbd5e1"/>
+      <stop offset="75%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#64748b"/>
+    </linearGradient>
+    <linearGradient id="metalV" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#cbd5e1"/>
+      <stop offset="30%" stop-color="#f1f5f9"/>
+      <stop offset="65%" stop-color="#94a3b8"/>
+      <stop offset="100%" stop-color="#475569"/>
+    </linearGradient>
+    <linearGradient id="aluPlate" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f1f5f9"/>
+      <stop offset="50%" stop-color="#cbd5e1"/>
+      <stop offset="100%" stop-color="#94a3b8"/>
+    </linearGradient>
+    <linearGradient id="studioBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#e8eef7"/>
+    </linearGradient>
+    <radialGradient id="laserGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="1"/>
+      <stop offset="25%" stop-color="#fbbf24" stop-opacity="0.95"/>
+      <stop offset="55%" stop-color="#ed3833" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#ed3833" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="gridBlueprint" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="rgba(148,163,184,0.14)" stroke-width="1"/>
+      <path d="M 200 0 L 0 0 0 200" fill="none" stroke="rgba(148,163,184,0.28)" stroke-width="1.2"/>
+    </pattern>
+    <pattern id="gridLight" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="rgba(0,51,136,0.06)" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="600" height="400" fill="url(#studioBg)"/>
+  <rect width="600" height="400" fill="url(#gridLight)"/>
+  
+    <path d="M 326.0 200.0 L 325.8 206.0 L 344.3 211.9 L 341.6 225.1 L 322.3 223.5 L 320.2 229.1 L 317.7 234.5 L 332.5 247.1 L 325.1 258.2 L 307.8 249.4 L 303.7 253.7 L 299.4 257.8 L 308.2 275.1 L 297.1 282.5 L 284.5 267.7 L 279.1 270.2 L 273.5 272.3 L 275.1 291.6 L 261.9 294.3 L 256.0 275.8 L 250.0 276.0 L 244.0 275.8 L 238.1 294.3 L 224.9 291.6 L 226.5 272.3 L 220.9 270.2 L 215.5 267.7 L 202.9 282.5 L 191.8 275.1 L 200.6 257.8 L 196.3 253.7 L 192.2 249.4 L 174.9 258.2 L 167.5 247.1 L 182.3 234.5 L 179.8 229.1 L 177.7 223.5 L 158.4 225.1 L 155.7 211.9 L 174.2 206.0 L 174.0 200.0 L 174.2 194.0 L 155.7 188.1 L 158.4 174.9 L 177.7 176.5 L 179.8 170.9 L 182.3 165.5 L 167.5 152.9 L 174.9 141.8 L 192.2 150.6 L 196.3 146.3 L 200.6 142.2 L 191.8 124.9 L 202.9 117.5 L 215.5 132.3 L 220.9 129.8 L 226.5 127.7 L 224.9 108.4 L 238.1 105.7 L 244.0 124.2 L 250.0 124.0 L 256.0 124.2 L 261.9 105.7 L 275.1 108.4 L 273.5 127.7 L 279.1 129.8 L 284.5 132.3 L 297.1 117.5 L 308.2 124.9 L 299.4 142.2 L 303.7 146.3 L 307.8 150.6 L 325.1 141.8 L 332.5 152.9 L 317.7 165.5 L 320.2 170.9 L 322.3 176.5 L 341.6 174.9 L 344.3 188.1 L 325.8 194.0 Z" fill="url(#metalH)" stroke="#334155" stroke-width="2.5"/>
+    <circle cx="250" cy="200" r="35" fill="#0f172a" stroke="#003388" stroke-width="5"/>
+    <path d="M 448.0 235.0 L 447.7 240.5 L 462.0 246.3 L 458.7 258.7 L 443.4 256.6 L 440.9 261.5 L 437.9 266.2 L 447.4 278.3 L 438.3 287.4 L 426.2 277.9 L 421.5 280.9 L 416.6 283.4 L 418.7 298.7 L 406.3 302.0 L 400.5 287.7 L 395.0 288.0 L 389.5 287.7 L 383.7 302.0 L 371.3 298.7 L 373.4 283.4 L 368.5 280.9 L 363.8 277.9 L 351.7 287.4 L 342.6 278.3 L 352.1 266.2 L 349.1 261.5 L 346.6 256.6 L 331.3 258.7 L 328.0 246.3 L 342.3 240.5 L 342.0 235.0 L 342.3 229.5 L 328.0 223.7 L 331.3 211.3 L 346.6 213.4 L 349.1 208.5 L 352.1 203.8 L 342.6 191.7 L 351.7 182.6 L 363.8 192.1 L 368.5 189.1 L 373.4 186.6 L 371.3 171.3 L 383.7 168.0 L 389.5 182.3 L 395.0 182.0 L 400.5 182.3 L 406.3 168.0 L 418.7 171.3 L 416.6 186.6 L 421.5 189.1 L 426.2 192.1 L 438.3 182.6 L 447.4 191.7 L 437.9 203.8 L 440.9 208.5 L 443.4 213.4 L 458.7 211.3 L 462.0 223.7 L 447.7 229.5 Z" fill="url(#aluPlate)" stroke="#334155" stroke-width="2.5"/>
+    <circle cx="395" cy="235" r="22" fill="#0f172a" stroke="#ed3833" stroke-width="4"/>
+  
+</svg>

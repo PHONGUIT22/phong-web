@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560">
+  
+  <defs>
+    <linearGradient id="steelDark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="55%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#0a1628"/>
+    </linearGradient>
+    <linearGradient id="navyInd" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#002366"/>
+      <stop offset="60%" stop-color="#003388"/>
+      <stop offset="100%" stop-color="#0b668f"/>
+    </linearGradient>
+    <linearGradient id="metalH" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#94a3b8"/>
+      <stop offset="25%" stop-color="#e2e8f0"/>
+      <stop offset="50%" stop-color="#cbd5e1"/>
+      <stop offset="75%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#64748b"/>
+    </linearGradient>
+    <linearGradient id="metalV" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#cbd5e1"/>
+      <stop offset="30%" stop-color="#f1f5f9"/>
+      <stop offset="65%" stop-color="#94a3b8"/>
+      <stop offset="100%" stop-color="#475569"/>
+    </linearGradient>
+    <linearGradient id="aluPlate" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f1f5f9"/>
+      <stop offset="50%" stop-color="#cbd5e1"/>
+      <stop offset="100%" stop-color="#94a3b8"/>
+    </linearGradient>
+    <linearGradient id="studioBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#e8eef7"/>
+    </linearGradient>
+    <radialGradient id="laserGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="1"/>
+      <stop offset="25%" stop-color="#fbbf24" stop-opacity="0.95"/>
+      <stop offset="55%" stop-color="#ed3833" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#ed3833" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="gridBlueprint" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="rgba(148,163,184,0.14)" stroke-width="1"/>
+      <path d="M 200 0 L 0 0 0 200" fill="none" stroke="rgba(148,163,184,0.28)" stroke-width="1.2"/>
+    </pattern>
+    <pattern id="gridLight" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="rgba(0,51,136,0.06)" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="800" height="560" fill="#0f172a"/>
+  <rect width="800" height="560" fill="url(#gridBlueprint)"/>
+  <!-- Factory Roof Trusses -->
+  <polygon points="0,0 800,0 800,115 0,115" fill="#162238"/>
+  <path d="M 0 115 L 80 40 L 160 115 L 240 40 L 320 115 L 400 40 L 480 115 L 560 40 L 640 115 L 720 40 L 800 115" fill="none" stroke="#334155" stroke-width="4"/>
+  <!-- Overhead Crane Beam -->
+  <rect x="0" y="130" width="800" height="24" fill="#fbbf24" opacity="0.9"/>
+  <rect x="330" y="122" width="110" height="40" rx="3" fill="#003388" stroke="#ffffff" stroke-width="1.5"/>
+  <!-- Epoxy Factory Floor -->
+  <polygon points="0,390 800,390 800,560 0,560" fill="#1e293b"/>
+  <line x1="0" y1="415" x2="800" y2="415" stroke="#fbbf24" stroke-width="3" stroke-dasharray="16 10"/>
+  <!-- Row of 3 CNC Machining Centers -->
+  <g transform="translate(55,215)">
+    <rect width="205" height="175" rx="6" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+    <rect x="0" y="0" width="205" height="32" rx="4" fill="#003388"/>
+    <rect x="22" y="52" width="105" height="90" rx="3" fill="#0f172a" stroke="#64748b" stroke-width="2"/>
+    <rect x="142" y="52" width="46" height="70" rx="2" fill="#1e293b"/>
+    <rect x="148" y="60" width="34" height="24" fill="#38bdf8" opacity="0.8"/>
+    <circle cx="165" cy="100" r="6" fill="#ed3833"/>
+  </g>
+  <g transform="translate(295,215)">
+    <rect width="205" height="175" rx="6" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+    <rect x="0" y="0" width="205" height="32" rx="4" fill="#003388"/>
+    <rect x="22" y="52" width="105" height="90" rx="3" fill="#0f172a" stroke="#64748b" stroke-width="2"/>
+    <rect x="142" y="52" width="46" height="70" rx="2" fill="#1e293b"/>
+    <rect x="148" y="60" width="34" height="24" fill="#38bdf8" opacity="0.8"/>
+    <circle cx="165" cy="100" r="6" fill="#22c55e"/>
+  </g>
+  <g transform="translate(535,215)">
+    <rect width="205" height="175" rx="6" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+    <rect x="0" y="0" width="205" height="32" rx="4" fill="#0b668f"/>
+    <rect x="22" y="52" width="105" height="90" rx="3" fill="#0f172a" stroke="#64748b" stroke-width="2"/>
+    <rect x="142" y="52" width="46" height="70" rx="2" fill="#1e293b"/>
+    <rect x="148" y="60" width="34" height="24" fill="#fbbf24" opacity="0.8"/>
+    <circle cx="165" cy="100" r="6" fill="#22c55e"/>
+  </g>
+  <!-- Pallet / CMM Inspection Station Foreground -->
+  <rect x="120" y="440" width="560" height="72" rx="4" fill="#0f172a" stroke="#475569" stroke-width="2"/>
+  <path d="M 217.0 476.0 L 216.9 478.1 L 221.6 480.4 L 220.0 485.1 L 214.9 484.2 L 213.8 486.0 L 212.4 487.6 L 214.9 492.2 L 210.8 495.1 L 207.2 491.4 L 205.3 492.2 L 203.2 492.7 L 202.5 497.9 L 197.5 497.9 L 196.8 492.7 L 194.7 492.2 L 192.8 491.4 L 189.2 495.1 L 185.1 492.2 L 187.6 487.6 L 186.2 486.0 L 185.1 484.2 L 180.0 485.1 L 178.4 480.4 L 183.1 478.1 L 183.0 476.0 L 183.1 473.9 L 178.4 471.6 L 180.0 466.9 L 185.1 467.8 L 186.2 466.0 L 187.6 464.4 L 185.1 459.8 L 189.2 456.9 L 192.8 460.6 L 194.7 459.8 L 196.8 459.3 L 197.5 454.1 L 202.5 454.1 L 203.2 459.3 L 205.3 459.8 L 207.2 460.6 L 210.8 456.9 L 214.9 459.8 L 212.4 464.4 L 213.8 466.0 L 214.9 467.8 L 220.0 466.9 L 221.6 471.6 L 216.9 473.9 Z" fill="url(#metalH)"/>
+  <path d="M 277.0 476.0 L 276.9 478.1 L 281.6 480.4 L 280.0 485.1 L 274.9 484.2 L 273.8 486.0 L 272.4 487.6 L 274.9 492.2 L 270.8 495.1 L 267.2 491.4 L 265.3 492.2 L 263.2 492.7 L 262.5 497.9 L 257.5 497.9 L 256.8 492.7 L 254.7 492.2 L 252.8 491.4 L 249.2 495.1 L 245.1 492.2 L 247.6 487.6 L 246.2 486.0 L 245.1 484.2 L 240.0 485.1 L 238.4 480.4 L 243.1 478.1 L 243.0 476.0 L 243.1 473.9 L 238.4 471.6 L 240.0 466.9 L 245.1 467.8 L 246.2 466.0 L 247.6 464.4 L 245.1 459.8 L 249.2 456.9 L 252.8 460.6 L 254.7 459.8 L 256.8 459.3 L 257.5 454.1 L 262.5 454.1 L 263.2 459.3 L 265.3 459.8 L 267.2 460.6 L 270.8 456.9 L 274.9 459.8 L 272.4 464.4 L 273.8 466.0 L 274.9 467.8 L 280.0 466.9 L 281.6 471.6 L 276.9 473.9 Z" fill="url(#metalH)"/>
+  <rect x="330" y="454" width="160" height="44" rx="2" fill="url(#aluPlate)"/>
+  <rect x="530" y="456" width="110" height="40" rx="2" fill="#003388" stroke="#38bdf8"/>
+</svg>
