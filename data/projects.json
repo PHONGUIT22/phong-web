@@ -60,6 +60,18 @@
     "status": "LIVE • 2,977 OUTCODES"
   },
   {
+    "id": "winter-fold",
+    "name": "Winter Fold: The Black Bell",
+    "tagline": "PS1-style psychological folk horror game & WebGL build",
+    "description": "Retro PS1-era psychological folk horror experience built with Godot and Blender—featuring vertex-snapping dithering shaders, procedural audio synthesis, and an interactive WebGL browser build playable on itch.io.",
+    "category": "Game / Graphics",
+    "tech": ["Godot", "Blender", "PS1 Shader", "WebGL", "Procedural Audio"],
+    "github": null,
+    "demo": "https://hacphong.itch.io/winter-fold",
+    "featured": false,
+    "status": "LIVE • ITCH.IO"
+  },
+  {
     "id": "oop-uit",
     "name": "OOP UIT Systems",
     "tagline": "Advanced Object-Oriented Programming architectures & design patterns",

@@ -55,6 +55,8 @@ export default function HomePage() {
             "https://checkdamp.co.uk/",
             "https://counciltaxcost.co.uk/",
             "https://counciltaxcost.co.uk/about",
+            "https://www.youtube.com/@hacphonghorror",
+            "https://hacphong.itch.io/winter-fold",
             "https://www.uit.edu.vn",
           ],
           "affiliation": {
