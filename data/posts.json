@@ -1,5 +1,14 @@
 [
   {
+    "slug": "winter-fold-godot-ps1-pipeline-webgl2",
+    "title": "Building a Retro PS1 Rendering Pipeline, Procedural Audio Engine & WebGL2 Port in Godot 4 (Winter Fold)",
+    "excerpt": "A technical breakdown of building Winter Fold: a deterministic Blender + Python asset pipeline, screen-space PS1 post-processing, stdlib audio synthesis, WebGL2 compatibility fixes, and automated 9:16 Shorts distribution.",
+    "date": "2026-12-13",
+    "tags": ["Godot 4", "Shaders", "Audio DSP", "WebGL2", "Blender", "Game Dev"],
+    "readingTime": "9 min read",
+    "featured": true
+  },
+  {
     "slug": "architecting-counciltaxcost-uk-civic-finance-engine",
     "title": "Architecting CouncilTaxCost.co.uk: Normalizing Multi-Jurisdiction UK Local Government Finance Data Across 2,977 Outcodes and 363 Billing Authorities",
     "excerpt": "How I engineered an open-data civic finance engine unifying MHCLG 2026/27 billing registers, Scottish 360ths multipliers, Welsh 2003 Band I tables, and VOA valuation rules into a deterministic calculator and programmatic lookup platform.",
