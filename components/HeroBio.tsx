@@ -64,7 +64,7 @@ export default function HeroBio({
               className="inline-flex items-center gap-1 text-slate-600 hover:text-brand-700 transition-colors"
             >
               <GraduationCap className="h-3.5 w-3.5 text-slate-400" />
-              <span>UIT • VNU-HCM (University of Information Technology)</span>
+              <span>UIT • VNU-HCM (Graduated June 2026)</span>
             </a>
             <span className="text-slate-300">•</span>
             <span>Focus: MCP • Nostr / Cashu • Programmatic SEO</span>

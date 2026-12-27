@@ -32,12 +32,15 @@ export interface Profile {
   headline: string;
   subtitle: string;
   bio: string;
+  birthDate?: string;
   status: string;
   location: string;
   education?: {
     school: string;
     url: string;
     degree: string;
+    graduationDate?: string;
+    graduationLabel?: string;
   };
   nostr: {
     nip05: string;
@@ -48,6 +51,11 @@ export interface Profile {
   links: {
     email: string;
     github: string;
+    githubAlt?: string;
+    hashnode?: string;
+    youtube?: string;
+    itchio?: string;
+    primal?: string;
     x?: string;
     linkedin?: string;
     facebook?: string;

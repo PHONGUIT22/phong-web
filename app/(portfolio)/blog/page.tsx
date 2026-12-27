@@ -1,5 +1,11 @@
 import type { Metadata } from "next";
-import { getAllPosts } from "@/lib/markdown";
+import { getAllPosts, getProfile } from "@/lib/markdown";
+import {
+  SITE_URL,
+  WEBSITE_ID,
+  getAuthorPersonJsonLd,
+  getAuthorRef,
+} from "@/lib/entity";
 import BlogArchive from "@/components/BlogArchive";
 import JsonLd from "@/components/JsonLd";
 import { BookOpen } from "lucide-react";
@@ -7,47 +13,54 @@ import { BookOpen } from "lucide-react";
 export const metadata: Metadata = {
   title: "Transmission Logs & Tech Writing • Nguyễn Hạc Phong",
   description:
-    "Engineering essays and architectural blueprints on Model Context Protocol (MCP), Chaumian eCash (Cashu/Nostr), Programmatic SEO, and embedded AI agents.",
+    "Engineering essays and architectural blueprints on Model Context Protocol (MCP), Chaumian eCash (Cashu/Nostr), Programmatic SEO, Godot 4, and embedded AI agents.",
   alternates: {
     canonical: "/blog",
   },
   openGraph: {
     title: "Transmission Logs & Tech Writing • Nguyễn Hạc Phong",
     description:
-      "Engineering essays and architectural blueprints on Model Context Protocol (MCP), Chaumian eCash (Cashu/Nostr), Programmatic SEO, and embedded AI agents.",
-    url: "https://hacphong.com/blog",
+      "Engineering essays and architectural blueprints on Model Context Protocol (MCP), Chaumian eCash (Cashu/Nostr), Programmatic SEO, Godot 4, and embedded AI agents.",
+    url: `${SITE_URL}/blog`,
+    images: [
+      {
+        url: "/og-image.png",
+        width: 1200,
+        height: 630,
+        alt: "Nguyễn Hạc Phong — Transmission Logs",
+      },
+    ],
   },
 };
 
 export default function BlogPage() {
   const posts = getAllPosts();
+  const profile = getProfile();
 
   const blogJsonLd = {
     "@context": "https://schema.org",
-    "@type": "Blog",
-    "@id": "https://hacphong.com/blog/#blog",
-    "url": "https://hacphong.com/blog",
-    "name": "Nguyễn Hạc Phong Transmission Logs",
-    "description":
-      "Deep dives into protocol engineering, distributed systems, machine-to-machine payments, and scaling modern web software.",
-    "publisher": {
-      "@type": "Person",
-      "name": "Nguyễn Hạc Phong",
-      "alternateName": "Hạc Phong",
-      "url": "https://hacphong.com",
-    },
-    "blogPost": posts.map((post) => ({
-      "@type": "BlogPosting",
-      "headline": post.title,
-      "description": post.excerpt,
-      "datePublished": post.date,
-      "url": `https://hacphong.com/blog/${post.slug}`,
-      "author": {
-        "@type": "Person",
-        "name": "Nguyễn Hạc Phong",
-        "alternateName": "Hạc Phong",
+    "@graph": [
+      {
+        "@type": "Blog",
+        "@id": `${SITE_URL}/blog/#blog`,
+        url: `${SITE_URL}/blog`,
+        isPartOf: { "@id": WEBSITE_ID },
+        name: "Nguyễn Hạc Phong Transmission Logs",
+        description:
+          "Deep dives into protocol engineering, distributed systems, machine-to-machine payments, and scaling modern web software.",
+        publisher: getAuthorRef(),
+        author: getAuthorRef(),
+        blogPost: posts.map((post) => ({
+          "@type": "BlogPosting",
+          headline: post.title,
+          description: post.excerpt,
+          datePublished: post.date,
+          url: `${SITE_URL}/blog/${post.slug}`,
+          author: getAuthorRef(),
+        })),
       },
-    })),
+      getAuthorPersonJsonLd(profile),
+    ],
   };
 
   return (

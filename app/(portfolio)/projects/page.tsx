@@ -1,5 +1,12 @@
 import type { Metadata } from "next";
-import { getAllProjects } from "@/lib/markdown";
+import { getAllProjects, getProfile } from "@/lib/markdown";
+import {
+  SITE_URL,
+  WEBSITE_ID,
+  getAuthorPersonJsonLd,
+  getAuthorRef,
+  getProjectSchemaItem,
+} from "@/lib/entity";
 import ProjectsDirectory from "@/components/ProjectsDirectory";
 import JsonLd from "@/components/JsonLd";
 import { Layers } from "lucide-react";
@@ -7,64 +14,53 @@ import { Layers } from "lucide-react";
 export const metadata: Metadata = {
   title: "Projects & Systems Catalog • Nguyễn Hạc Phong",
   description:
-    "Open-source software, AST context paging gateways (Phonix v2.1), Model Context Protocol implementations (NostrPulse MCP), and high-traffic programmatic web engines (CheckDamp UK).",
+    "Open-source software, AST context paging gateways (Phonix v2.1), Model Context Protocol implementations (NostrPulse MCP), UK open-data engines, and Godot 4 WebGL2 builds.",
   alternates: {
     canonical: "/projects",
   },
   openGraph: {
     title: "Projects & Systems Catalog • Nguyễn Hạc Phong",
     description:
-      "Open-source software, AST context paging gateways, Model Context Protocol implementations, and programmatic web engines.",
-    url: "https://hacphong.com/projects",
+      "Open-source software, AST context paging gateways, Model Context Protocol implementations, programmatic web engines, and Godot 4 builds.",
+    url: `${SITE_URL}/projects`,
+    images: [
+      {
+        url: "/og-image.png",
+        width: 1200,
+        height: 630,
+        alt: "Nguyễn Hạc Phong — Projects & Systems Catalog",
+      },
+    ],
   },
 };
 
 export default function ProjectsPage() {
   const projects = getAllProjects();
+  const profile = getProfile();
 
   const projectsJsonLd = {
     "@context": "https://schema.org",
-    "@type": "CollectionPage",
-    "@id": "https://hacphong.com/projects/#webpage",
-    "url": "https://hacphong.com/projects",
-    "name": "Projects & Systems Catalog • Nguyễn Hạc Phong",
-    "description":
-      "Comprehensive directory of open-source architectures, autonomous AI agents, Model Context Protocol servers, and organic traffic micro-SaaS engines.",
-    "mainEntity": {
-      "@type": "ItemList",
-      "itemListElement": projects.map((p, index) => ({
-        "@type": "ListItem",
-        "position": index + 1,
-        "item": {
-          ...(p.github
-            ? {
-                "@type": "SoftwareSourceCode",
-                "codeRepository": p.github,
-                "programmingLanguage": p.tech,
-              }
-            : {
-                "@type": "WebApplication",
-                "applicationCategory": "BusinessApplication",
-                "operatingSystem": "All",
-                "browserRequirements": "Requires JavaScript. Requires HTML5.",
-                "offers": {
-                  "@type": "Offer",
-                  "price": "0",
-                  "priceCurrency": "USD",
-                },
-              }),
-          "name": p.name,
-          "description": p.description,
-          "url": p.demo || p.github || "https://hacphong.com/projects",
-          "author": {
-            "@type": "Person",
-            "name": "Nguyễn Hạc Phong",
-            "alternateName": "Hạc Phong",
-            "url": "https://hacphong.com",
-          },
+    "@graph": [
+      {
+        "@type": "CollectionPage",
+        "@id": `${SITE_URL}/projects/#webpage`,
+        url: `${SITE_URL}/projects`,
+        isPartOf: { "@id": WEBSITE_ID },
+        author: getAuthorRef(),
+        name: "Projects & Systems Catalog • Nguyễn Hạc Phong",
+        description:
+          "Comprehensive directory of open-source architectures, autonomous AI agents, Model Context Protocol servers, organic traffic micro-SaaS engines, and Godot 4 graphics builds.",
+        mainEntity: {
+          "@type": "ItemList",
+          itemListElement: projects.map((p, index) => ({
+            "@type": "ListItem",
+            position: index + 1,
+            item: getProjectSchemaItem(p),
+          })),
         },
-      })),
-    },
+      },
+      getAuthorPersonJsonLd(profile),
+    ],
   };
 
   return (

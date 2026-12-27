@@ -16,6 +16,7 @@ export default function Header() {
 
   const navItems = [
     { label: "Overview", href: "/" },
+    { label: "About", href: "/about" },
     { label: "Projects", href: "/projects" },
     { label: "Writing", href: "/blog" },
   ];

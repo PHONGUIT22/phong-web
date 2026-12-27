@@ -32,11 +32,11 @@ export default function Footer() {
                 UIT (VNU-HCM)
               </a>
               <span>•</span>
-              <span>University of Information Technology</span>
+              <span>Graduated June 2026</span>
             </div>
             <div className="flex items-center gap-2 text-[11px] text-slate-400">
               <span className="inline-block h-2 w-2 rounded-full bg-emerald-500"></span>
-              <span>Built with Next.js 16 & Tailwind CSS • 0 Cookies</span>
+              <span>Built with Next.js & Tailwind CSS • 0 Cookies</span>
             </div>
           </div>
 
@@ -49,6 +49,11 @@ export default function Footer() {
               <li>
                 <Link href="/" className="hover:text-slate-900 transition-colors">
                   Overview
+                </Link>
+              </li>
+              <li>
+                <Link href="/about" className="hover:text-slate-900 transition-colors">
+                  About & Bio
                 </Link>
               </li>
               <li>
@@ -104,12 +109,56 @@ export default function Footer() {
               </li>
               <li>
                 <a
+                  href="https://github.com/KoVN-s"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="hover:text-slate-900 transition-colors flex items-center gap-1"
+                >
+                  <span>GitHub @KoVN-s</span>
+                  <ArrowUpRight className="h-3 w-3" />
+                </a>
+              </li>
+              <li>
+                <a
                   href="https://www.linkedin.com/in/nguy%E1%BB%85n-phong-a673681b5/"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="hover:text-slate-900 transition-colors flex items-center gap-1"
                 >
                   <span>LinkedIn</span>
+                  <ArrowUpRight className="h-3 w-3" />
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://hashnode.com/@phong11112"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="hover:text-slate-900 transition-colors flex items-center gap-1"
+                >
+                  <span>Hashnode</span>
+                  <ArrowUpRight className="h-3 w-3" />
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://www.youtube.com/@hacphonghorror"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="hover:text-slate-900 transition-colors flex items-center gap-1"
+                >
+                  <span>YouTube @hacphonghorror</span>
+                  <ArrowUpRight className="h-3 w-3" />
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://hacphong.itch.io/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="hover:text-slate-900 transition-colors flex items-center gap-1"
+                >
+                  <span>itch.io</span>
                   <ArrowUpRight className="h-3 w-3" />
                 </a>
               </li>

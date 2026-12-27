@@ -6,6 +6,15 @@ import BlogTimeline from "@/components/BlogTimeline";
 import NostrCard from "@/components/NostrCard";
 import JsonLd from "@/components/JsonLd";
 import { getProfile, getFeaturedProjects, getAllPosts } from "@/lib/markdown";
+import {
+  AUTHOR_ID,
+  SITE_URL,
+  WEBSITE_ID,
+  getAuthorPersonJsonLd,
+  getAuthorRef,
+  getProjectSchemaItem,
+  getWebsiteNode,
+} from "@/lib/entity";
 
 export default function HomePage() {
   const profile = getProfile();
@@ -15,108 +24,26 @@ export default function HomePage() {
   const homeJsonLd = {
     "@context": "https://schema.org",
     "@graph": [
-      {
-        "@type": "WebSite",
-        "@id": "https://hacphong.com/#website",
-        "url": "https://hacphong.com",
-        "name": "Hạc Phong (Nguyễn Hạc Phong) Engineering Portfolio",
-        "description": "Architecting autonomous AI infrastructure & high-performance web systems.",
-        "inLanguage": "en-US",
-      },
+      getWebsiteNode(),
       {
         "@type": "ProfilePage",
-        "@id": "https://hacphong.com/#webpage",
-        "url": "https://hacphong.com",
-        "name": "Hạc Phong (Nguyễn Hạc Phong) • Systems Engineer & AI Infrastructure",
-        "isPartOf": {
-          "@id": "https://hacphong.com/#website",
-        },
-        "mainEntity": {
-          "@type": "Person",
-          "@id": "https://hacphong.com/#author",
-          "name": "Nguyễn Hạc Phong",
-          "alternateName": [
-            "Hạc Phong",
-            "Nguyen Hạc Phong",
-            "Phong Hạc",
-            "PHONGUIT22",
-            "Nguyen Phong"
-          ],
-          "jobTitle": "Full-Stack Systems & AI Infrastructure Engineer",
-          "url": "https://hacphong.com",
-          "image": "https://hacphong.com/icon.svg",
-          "email": "mailto:phong@hacphong.com",
-          "sameAs": [
-            "https://github.com/PHONGUIT22",
-            "https://www.linkedin.com/in/nguy%E1%BB%85n-phong-a673681b5/",
-            "https://www.facebook.com/phong.nguyen.916206/",
-            "https://layers.to/np798573l7ecnk8fcs",
-            "https://www.npmjs.com/package/nostrpulse-mcp",
-            "https://checkdamp.co.uk/",
-            "https://counciltaxcost.co.uk/",
-            "https://counciltaxcost.co.uk/about",
-            "https://www.youtube.com/@hacphonghorror",
-            "https://hacphong.itch.io/winter-fold",
-            "https://www.uit.edu.vn",
-          ],
-          "affiliation": {
-            "@type": "EducationalOrganization",
-            "name": "University of Information Technology - VNU-HCM",
-            "alternateName": "UIT",
-            "url": "https://www.uit.edu.vn",
-          },
-          "alumniOf": {
-            "@type": "EducationalOrganization",
-            "name": "University of Information Technology - VNU-HCM",
-            "alternateName": "UIT",
-            "url": "https://www.uit.edu.vn",
-          },
-          "knowsAbout": [
-            "AI Infrastructure",
-            "Model Context Protocol",
-            "AST Context Paging",
-            "Z3 Theorem Prover",
-            "Cashu Chaumian eCash",
-            "Nostr Protocol",
-            "Programmatic SEO",
-            "Next.js",
-            "TypeScript",
-            "Python",
-          ],
-          "description": profile.bio,
-        },
+        "@id": `${SITE_URL}/#webpage`,
+        url: SITE_URL,
+        name: "Hạc Phong (Nguyễn Hạc Phong) • Systems Engineer & AI Infrastructure",
+        isPartOf: { "@id": WEBSITE_ID },
+        about: getAuthorRef(),
+        mainEntity: { "@id": AUTHOR_ID },
+        inLanguage: "en-US",
       },
+      getAuthorPersonJsonLd(profile),
       {
         "@type": "ItemList",
-        "name": "Featured Production Systems",
-        "itemListElement": featuredProjects.map((p, index) => ({
+        "@id": `${SITE_URL}/#featured-systems`,
+        name: "Featured Production Systems",
+        itemListElement: featuredProjects.map((p, index) => ({
           "@type": "ListItem",
-          "position": index + 1,
-          "item": {
-            ...(p.github
-              ? {
-                  "@type": "SoftwareSourceCode",
-                  "codeRepository": p.github,
-                  "programmingLanguage": p.tech,
-                }
-              : {
-                  "@type": "WebApplication",
-                  "applicationCategory": "BusinessApplication",
-                  "operatingSystem": "All",
-                  "browserRequirements": "Requires JavaScript. Requires HTML5.",
-                  "offers": {
-                    "@type": "Offer",
-                    "price": "0",
-                    "priceCurrency": "USD",
-                  },
-                }),
-            "name": p.name,
-            "description": p.description,
-            "url": p.demo || p.github || "https://hacphong.com/projects",
-            "author": {
-              "@id": "https://hacphong.com/#author",
-            },
-          },
+          position: index + 1,
+          item: getProjectSchemaItem(p),
         })),
       },
     ],

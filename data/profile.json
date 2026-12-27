@@ -3,14 +3,17 @@
   "alias": "Hạc Phong (Nguyen Phong)",
   "title": "Full-Stack Systems & AI Infrastructure Engineer",
   "headline": "Architecting autonomous AI infrastructure & high-performance web systems.",
-  "subtitle": "Hạc Phong (Nguyễn Hạc Phong) • Systems Engineer specializing in Context MMU Gateways, Model Context Protocol (MCP), Chaumian eCash & Programmatic SEO.",
-  "bio": "Hạc Phong (Nguyễn Hạc Phong) là Full-Stack & AI Infrastructure Engineer chuyên sâu về deterministic context paging gateways (Phonix G-MMU), decentralized M2M payment & trust protocols (NostrPulse MCP), và high-traffic Programmatic SEO platforms (CheckDamp UK).",
+  "subtitle": "Hạc Phong (Nguyễn Hạc Phong) • Systems Engineer specializing in Context MMU Gateways, Model Context Protocol (MCP), Chaumian eCash, Programmatic SEO & Godot 4.",
+  "bio": "Nguyễn Hạc Phong (also known as Hạc Phong; born November 13, 2004) is a Vietnamese Full-Stack Systems and AI Infrastructure Engineer based in Ho Chi Minh City, Vietnam. He graduated in June 2026 from the University of Information Technology (UIT) - VNU-HCM in Computer Science / Software Engineering. He designs deterministic AI context-paging gateways (Phonix v2.1), Model Context Protocol payment and trust rails (NostrPulse MCP), UK open-data programmatic platforms (CheckDamp UK, WaterHardness.uk, CouncilTaxCost.co.uk), and retro Godot 4 WebGL2 projects (Winter Fold: The Black Bell).",
+  "birthDate": "2004-11-13",
   "status": "Available for engineering & research collaborations",
   "location": "Ho Chi Minh City, Vietnam",
   "education": {
     "school": "University of Information Technology (UIT) - VNU-HCM",
     "url": "https://www.uit.edu.vn",
-    "degree": "Computer Science / Software Engineering"
+    "degree": "Computer Science / Software Engineering",
+    "graduationDate": "2026-06",
+    "graduationLabel": "Graduated June 2026"
   },
   "nostr": {
     "nip05": "phong@hacphong.com",
@@ -21,8 +24,13 @@
   "links": {
     "email": "phong@hacphong.com",
     "github": "https://github.com/PHONGUIT22",
+    "githubAlt": "https://github.com/KoVN-s",
     "linkedin": "https://www.linkedin.com/in/nguy%E1%BB%85n-phong-a673681b5/",
     "facebook": "https://www.facebook.com/phong.nguyen.916206/",
-    "layers": "https://layers.to/np798573l7ecnk8fcs"
+    "layers": "https://layers.to/np798573l7ecnk8fcs",
+    "hashnode": "https://hashnode.com/@phong11112",
+    "youtube": "https://www.youtube.com/@hacphonghorror",
+    "itchio": "https://hacphong.itch.io/",
+    "primal": "https://primal.net/p/npub1p8jw2mhsel5vpcmgxu45nuwwxfwrqxv0pvygrvknelwhpyzf5v4sd3u7gw"
   }
 }

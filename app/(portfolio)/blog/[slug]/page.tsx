@@ -1,7 +1,14 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { getAllPosts, getPostBySlug } from "@/lib/markdown";
+import { getAllPosts, getPostBySlug, getProfile } from "@/lib/markdown";
+import {
+  OG_IMAGE_URL,
+  SITE_URL,
+  WEBSITE_ID,
+  getAuthorPersonJsonLd,
+  getAuthorRef,
+} from "@/lib/entity";
 import { ArrowLeft, Calendar, Clock } from "lucide-react";
 import NostrCard from "@/components/NostrCard";
 import JsonLd from "@/components/JsonLd";
@@ -29,7 +36,7 @@ export async function generateMetadata({
     };
   }
 
-  const canonicalUrl = `https://hacphong.com/blog/${post.slug}`;
+  const canonicalUrl = `${SITE_URL}/blog/${post.slug}`;
 
   return {
     title: `${post.title} • Nguyễn Hạc Phong`,
@@ -44,12 +51,21 @@ export async function generateMetadata({
       publishedTime: post.date,
       authors: ["Nguyễn Hạc Phong"],
       url: canonicalUrl,
+      images: [
+        {
+          url: "/og-image.png",
+          width: 1200,
+          height: 630,
+          alt: post.title,
+        },
+      ],
     },
     twitter: {
       card: "summary_large_image",
       title: post.title,
       description: post.excerpt,
       creator: "@PHONGUIT22",
+      images: ["/og-image.png"],
     },
   };
 }
@@ -57,12 +73,13 @@ export async function generateMetadata({
 export default async function BlogPostPage({ params }: PageProps) {
   const { slug } = await params;
   const post = await getPostBySlug(slug);
+  const profile = getProfile();
 
   if (!post) {
     notFound();
   }
 
-  const postUrl = `https://hacphong.com/blog/${post.slug}`;
+  const postUrl = `${SITE_URL}/blog/${post.slug}`;
 
   const articleJsonLd = {
     "@context": "https://schema.org",
@@ -70,53 +87,46 @@ export default async function BlogPostPage({ params }: PageProps) {
       {
         "@type": "TechArticle",
         "@id": `${postUrl}/#article`,
-        "isPartOf": {
+        isPartOf: {
           "@type": "WebPage",
           "@id": postUrl,
-          "url": postUrl,
-          "name": post.title,
+          url: postUrl,
+          name: post.title,
+          isPartOf: { "@id": WEBSITE_ID },
         },
-        "headline": post.title,
-        "description": post.excerpt,
-        "datePublished": post.date,
-        "dateModified": post.date,
-        "inLanguage": "en-US",
-        "mainEntityOfPage": postUrl,
-        "author": {
-          "@type": "Person",
-          "name": "Nguyễn Hạc Phong",
-          "alternateName": "Hạc Phong",
-          "url": "https://hacphong.com",
-        },
-        "publisher": {
-          "@type": "Person",
-          "name": "Nguyễn Hạc Phong",
-          "alternateName": "Hạc Phong",
-          "url": "https://hacphong.com",
-        },
-        "keywords": post.tags.join(", "),
+        headline: post.title,
+        description: post.excerpt,
+        image: OG_IMAGE_URL,
+        datePublished: post.date,
+        dateModified: post.date,
+        inLanguage: "en-US",
+        mainEntityOfPage: postUrl,
+        author: getAuthorRef(),
+        publisher: getAuthorRef(),
+        keywords: post.tags.join(", "),
       },
+      getAuthorPersonJsonLd(profile),
       {
         "@type": "BreadcrumbList",
         "@id": `${postUrl}/#breadcrumb`,
-        "itemListElement": [
+        itemListElement: [
           {
             "@type": "ListItem",
-            "position": 1,
-            "name": "Home",
-            "item": "https://hacphong.com",
+            position: 1,
+            name: "Home",
+            item: SITE_URL,
           },
           {
             "@type": "ListItem",
-            "position": 2,
-            "name": "Blog",
-            "item": "https://hacphong.com/blog",
+            position: 2,
+            name: "Blog",
+            item: `${SITE_URL}/blog`,
           },
           {
             "@type": "ListItem",
-            "position": 3,
-            "name": post.title,
-            "item": postUrl,
+            position: 3,
+            name: post.title,
+            item: postUrl,
           },
         ],
       },
